@@ -1,0 +1,181 @@
+1* Primera vez (solo el creador del repositorio)
+
+# 1. Crear el repositorio local
+git init
+
+# 2. Conectar con el repositorio remoto (GitHub/GitLab/etc.)
+git remote add origin <url>
+
+# 3. Subir el proyecto inicial
+git add .
+git commit -m "proyecto base"
+
+# 4. Cambiar el nombre de la rama principal a 'main'
+git branch -M main
+
+# 5. Subir al repositorio remoto
+git push -u origin main
+
+
+2* Primera vez (cada integrante, incluido el creador)
+
+# 1. Clonar el repositorio remoto a tu PC
+git clone <url>
+
+# 2. Entrar a la carpeta del proyecto
+cd <nombre_proyecto>
+
+# 3. Crear y cambiar a tu rama personal
+git checkout -b <mi_rama>
+
+# 4. Subir tu rama al repositorio remoto
+git push -u origin <mi_rama>
+
+
+3* Flujo diario (cada integrante)
+
+# 1. Cambiar a tu rama de trabajo
+git checkout <mi_rama>
+
+# 2. Actualizar tu rama con lo último de 'main'
+git pull origin <nombre de la rama mas actualizada del compañero>
+
+# 3. Realizar cambios en el proyecto (código, HTML, etc.)
+
+# Después de trabajar, preparar los cambios:
+git add .
+
+# 4. Confirmar los cambios con un mensaje descriptivo
+git commit -m "mensaje claro de lo que hiciste"
+
+# 5. Subir tu trabajo a tu rama remota
+git push origin <mi_rama>
+
+
+
+4* Unir cambios a main (cuando terminas una funcionalidad)
+
+Recomendado: hacerlo con un Pull Request (PR) desde GitHub, para que los demás revisen antes de mezclar.
+
+5* Pasos después de un Pull Request (PR) aceptado en GitHub:
+
+git checkout <mi_rama>
+git pull origin main
+
+
+
+
+-------ACTUALIZAMOS NOMBRE DE LAS RAMAS------------ wip/gerardo
+
+
+# Elimina la rama actual
+git push origin --delete nombre-antiguo
+
+# Agrega tu nueva rama
+git push origin nuevo-nombre
+
+# Subir tu rama al repositorio remoto
+git push -u origin <mi_rama>
+
+
+
+
+------------AGREGAMOS FORK-----------------
+
+
+Cada integrante (menos el líder)
+
+Entra al repo del líder en GitHub.
+
+Clic en Fork → Create Fork (se crea su copia personal).
+
+En la consola (sin borrar nada):
+
+# Quitar el remoto actual
+git remote remove origin
+
+# Agregar su fork como origin
+git remote add origin https://github.com/josuevega11/PasteleriaAurora.git
+
+
+
+# Agregar el repo del líder como upstream
+git remote add upstream https://github.com/GerardoDepazCruz/PasteleriaAurora.git
+
+Verificar:
+git remote -v
+
+Debe mostrar:
+origin   tu fork
+upstream repo del líder
+
+Subir su trabajo actual:
+git push -u origin <mi_rama>
+
+
+
+
+
+
+
+
+**********  MI FLUJO DIARIO   ****************
+# 1. Cambiar a tu rama de trabajo
+git checkout <mi_rama>
+
+# 2. Traer los últimos cambios del repositorio principal (del líder)
+git fetch upstream
+git merge upstream/main
+
+# 3. Realizar cambios en el proyecto (código, HTML, etc.)
+
+# 4. Preparar los cambios
+git add .
+
+# 5. Confirmar los cambios con un mensaje claro
+git commit -m "mensaje claro de lo que hiciste"
+
+# 6. Subir tu trabajo a tu fork remoto (tu propio repositorio)
+git push origin <mi_rama>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
